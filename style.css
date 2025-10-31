@@ -1,0 +1,185 @@
+*{box-sizing: border-box}
+body{
+    margin: 0;
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    background: linear-gradient(180deg,#eef4ff 0%, #f8fbff 100%);
+    color: #0b1220;
+}
+#navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 12px 20px;
+    background: linear-gradient(180deg,#1b2038 0%, #161837 100%);
+    color: #f4f6fb;
+    border-radius: 12px;
+    box-shadow: 0 8px 28px rgba(11,13,25,0.18);
+}
+
+nav #info{
+    font-size: 18px;
+    margin-left: 8px;
+    color: #f4f6fb;
+    font-weight: 600;
+}
+
+nav #links{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+nav #links a, .a1{
+    text-decoration: none;
+    color: #e6e8ff;
+    font-weight: 500;
+}
+.a2{
+    text-align: center;
+    margin-top: 8px;
+    color: #ffffff;
+}
+
+#Home{
+    background: linear-gradient(180deg,#1b2038 0%, #161837 100%);
+    border-radius: 20px;
+    margin: 20px auto;
+    max-width: 1000px;
+    padding: 32px;
+    color: #f4f6fb;
+    box-shadow: 0 10px 30px rgba(11,13,25,0.5);
+}
+
+.home-hero{
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 24px;
+    align-items: start;
+}
+.intro{
+    padding: 4px 8px;
+}
+
+.intro h1{
+    margin: 0 0 12px 0;
+    font-size: 28px;
+    letter-spacing: -0.2px;
+    color: #fff;
+}
+
+.intro p{
+    margin: 0 0 14px 0;
+    line-height: 1.6;
+    color: #d9def6;
+}
+
+.hobbies{
+    background: rgba(255,255,255,0.03);
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.hobbies h3{
+    margin: 0 0 8px 0;
+}
+
+.hobbies ul{
+    margin: 0;
+    padding-left: 18px;
+}
+
+.profile-image{
+    width: 100%;
+    max-width: 320px;
+    border-radius: 12px;
+    object-fit: cover;
+    display: block;
+    margin-left: auto;
+    margin-top: 12px;
+}
+
+#footer{
+    max-width: 1000px;
+    margin: 28px auto;
+    padding: 12px 20px;
+    text-align: center;
+    color: #333;
+}
+
+.section-card{
+    background: linear-gradient(180deg,#1b2038 0%, #161837 100%);
+    border-radius: 20px;
+    margin: 20px auto;
+    max-width: 1000px;
+    padding: 24px 32px;
+    color: #f4f6fb;
+    box-shadow: 0 10px 30px rgba(11,13,25,0.45);
+}
+
+.section-hero{
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 24px;
+    align-items: start;
+}
+
+.section-hero .content{
+    padding: 4px 8px;
+}
+
+.skills{
+    background: rgba(255,255,255,0.03);
+    padding: 12px;
+    border-radius: 12px;
+}
+
+form{
+    display: block;
+    margin: 0;
+}
+
+form label{ color: #d9def6; font-weight:600; }
+form input[type="text"], form textarea{
+    width: 100%;
+    max-width: 460px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.12);
+    background: rgba(255,255,255,0.02);
+    color: #f4f6fb;
+}
+form input[type="submit"], form input[type="reset"]{
+    padding: 8px 14px;
+    margin-right: 8px;
+    border-radius: 8px;
+    border: none;
+    background: #33406a;
+    color: #fff;
+    cursor: pointer;
+}
+
+@media (max-width: 760px){
+    .section-hero{
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 760px){
+    .home-hero{
+        grid-template-columns: 1fr;
+    }
+
+    .profile-image{
+        max-width: 240px;
+        margin: 12px auto 0 auto;
+    }
+
+    #Home{
+        margin: 16px;
+        padding: 20px;
+        border-radius: 14px;
+    }
+}
